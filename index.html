@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Button Example</title>
+  <style>
+    /* Page layout styling */
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f4f4f9;
+    }
+
+    /* Button styling */
+    .my-button {
+      background-color: #007BFF;
+      color: white;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    /* Hover effect */
+    .my-button:hover {
+      background-color: #0056b3;
+    }
+
+    /* Active (click) effect */
+    .my-button:active {
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HTML Button -->
+  <button type="button" class="my-button" onclick="handleClick()">Click Me</button>
+
+  <!-- JavaScript Action -->
+  <script>
+    function handleClick() {
+      alert("Hello! You clicked the button.");
+    }
+  </script>
+
+</body>
+</html>
